@@ -5,20 +5,21 @@ A modern and responsive personal finance management application built with React
 ## 📸 Screenshots
 
 ### Dashboard
-![SpendWise Dashboard](screenshots/dashboard.png)
+![Dashboard](Screenshots/Dashboard1.png)
 
 ### Expenses Management
-![Expenses](screenshots/expenses.png)
+![Expenses](Screenshots/Expenses.png)
 
 ### Budget Management
-![Budgets](screenshots/budgets.png)
+![Budgets](Screenshots/Budgets.png)
 
 ### Analytics
-![Analytics](screenshots/analytics.png)
+![Analytics](Screenshots/Analytics1.png)
 
 ### Dark Mode
-![Dark Mode](screenshots/dark-mode.png)
-
+![Dark Mode](Screenshots/Darkmode.png)
+### Add Expense
+![Add Expense](Screenshots/Add-Expense.png)
 ## ✨ Features
 
 - **Dashboard Overview** – View total balance, income, expenses, and monthly budget.
