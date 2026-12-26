@@ -120,7 +120,7 @@ The objective of SpendWise is to provide a simple and intuitive platform for man
 
 B.Tech Computer Science and Engineering
 
-GitHub: [Your GitHub Profile]https://github.com/prabasivanandam06-lgtm
+GitHub:https://github.com/prabasivanandam06-lgtm
 
 ---
 
