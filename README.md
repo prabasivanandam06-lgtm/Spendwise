@@ -59,8 +59,7 @@ A modern and responsive personal finance management application built with React
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPOSITORY.git
-```
+git clone https://github.com/prabasivanandam06-lgtm/Spendwise
 
 2. Navigate to the project directory:
 
@@ -120,7 +119,7 @@ The objective of SpendWise is to provide a simple and intuitive platform for man
 
 B.Tech Computer Science and Engineering
 
-GitHub: [Your GitHub Profile](https://github.com/YOUR-USERNAME)
+GitHub: [Your GitHub Profile]https://github.com/prabasivanandam06-lgtm
 
 ---
 
